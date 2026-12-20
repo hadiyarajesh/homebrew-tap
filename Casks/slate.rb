@@ -1,6 +1,6 @@
 cask "slate" do
-  version "0.1.4"
-  sha256 "d11e7d64342bc640dc221fb80b5fc7550ea284a73ca9596cc2e6d750ded66690"
+  version "0.1.5"
+  sha256 "7ba527a8be14f25446ab8f9ecee9bdbc14998eb1ee264384faff394f28bfd3ff"
 
   url "https://github.com/hadiyarajesh/slate/releases/download/v#{version}/Slate-#{version}.dmg"
   name "Slate"
